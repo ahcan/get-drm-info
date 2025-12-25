@@ -1,0 +1,17 @@
+[package]
+name = "get-drm-info"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+tokio = { version = "1.35", features = ["full"] }
+reqwest = { version = "0.11", features = ["blocking"] }
+quick-xml = "0.31"
+m3u8-rs = "6.0"
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+base64 = "0.21"
+hex = "0.4"
+colored = "2.1"
+url = "2.5"
